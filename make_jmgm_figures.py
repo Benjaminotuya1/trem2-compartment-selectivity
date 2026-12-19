@@ -122,71 +122,67 @@ def make_fig1():
 
 
 def make_fig2():
-    """Figure 2: Multi-Layer Interior Z-Rung Clinical Antibody Audit at 5.0 A (clean dynamic range, no star at zero)."""
+    """Figure 2: Multi-Layer Interior Z-Rung Clinical Antibody Audit at 1.4 A primary metric (real dynamic range)."""
     df = pd.read_csv(RES / "clinical_antibody_quadrant_multilayer_960pt.csv")
     clin = df.dropna(subset=["Phase3_ARIA_E_pct"]).copy()
     prop = df[df["Phase3_ARIA_E_pct"].isna()].iloc[0]
 
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.6, 5.2), gridspec_kw={"width_ratios": [1.18, 1.05]})
 
-    # Panel A: 5.0 A Multi-Layer Interior-Rung SASA (Plaque vs CAA) for all 7 Phase 3 clinical mAbs
-    ax1.axvspan(12, 52, ymin=0.0, ymax=1.0, color="#FEF2F2", alpha=0.55, zorder=0)
-    ax1.text(32, 69, "All 7 Clinical Phase 3 mAbs\nExpose Multi-Layer CAA Interior Rungs",
-             color="#991B1B", fontsize=8.8, fontweight="bold", ha="center", va="top")
+    ax1.axvspan(10, 48, ymin=0.0, ymax=1.0, color="#FEF2F2", alpha=0.55, zorder=0)
+    ax1.text(29, 71, "All 7 Clinical Phase 3 mAbs Are Resolved & Non-Zero\non Multi-Layer CAA Interior Rungs (13.0–42.8 Å²/res)",
+             color="#991B1B", fontsize=8.4, fontweight="bold", ha="center", va="top")
 
     sc = ax1.scatter(
-        clin["CAA_5A_Resolved_Mean"], clin["Plaque_5A_Resolved_Mean"],
+        clin["CAA_1.4A_PerRes"], clin["Plaque_1.4A_PerRes"],
         s=110 + clin["Phase3_ARIA_E_pct"] * 7.5,
         c=clin["Phase3_ARIA_E_pct"], cmap="YlOrRd", vmin=0, vmax=38,
         edgecolor="#1E293B", linewidth=1.1, zorder=4
     )
-    # Plot V40-I41-A42 honestly as open diamond at exact 8BG0 V40=0.0 (n=1 resolved) & low plaque interior exposure!
-    ax1.scatter([0.0], [prop["Plaque_5A_Resolved_Mean"]], s=180, marker="D",
+    ax1.scatter([prop["CAA_1.4A_PerRes"]], [prop["Plaque_1.4A_PerRes"]], s=180, marker="D",
                 facecolor="white", edgecolor=C_VHH, linewidth=2.0, zorder=5)
-    ax1.annotate(f"V40–I41–A42\n(Plaque: {prop['Plaque_5A_Resolved_Mean']:.1f} Å²/res;\n8BG0 V40=0.0, 4/5 unres.)",
-                 xy=(0.0, prop["Plaque_5A_Resolved_Mean"]), xytext=(-2.0, 58.0),
-                 fontsize=8.0, fontweight="bold", color=C_VHH,
+    ax1.annotate(f"V40–I41–A42\n(Plaque: {prop['Plaque_1.4A_PerRes']:.1f} Å²/res;\n8BG0 V40={prop['CAA_1.4A_PerRes']:.1f} n=1,\n4/5 CAA unres.)",
+                 xy=(prop["CAA_1.4A_PerRes"], prop["Plaque_1.4A_PerRes"]), xytext=(1.5, 42.0),
+                 fontsize=7.9, fontweight="bold", color=C_VHH,
                  arrowprops=dict(arrowstyle="->", color=C_VHH, lw=1.3))
 
     offsets = {
-        "Aducanumab":   (3, -8),
-        "Donanemab":    (-16, -9),
-        "Bapineuzumab": (3, 7),
-        "Lecanemab":    (4, 5),
-        "Gantenerumab": (4, 5),
-        "Solanezumab":  (-11, -8),
-        "Crenezumab":   (-15, 7),
+        "Aducanumab":   (4, 5),
+        "Donanemab":    (4, -7),
+        "Bapineuzumab": (-16, -9),
+        "Lecanemab":    (-16, 6),
+        "Gantenerumab": (3, 5),
+        "Solanezumab":  (-9, -8),
+        "Crenezumab":   (-14, 5),
     }
     for _, r in clin.iterrows():
         dx, dy = offsets[r["Antibody"]]
         ax1.annotate(f"{r['Antibody']} ({r['Phase3_ARIA_E_pct']:.1f}%)",
-                     xy=(r["CAA_5A_Resolved_Mean"], r["Plaque_5A_Resolved_Mean"]),
-                     xytext=(r["CAA_5A_Resolved_Mean"] + dx, r["Plaque_5A_Resolved_Mean"] + dy),
-                     fontsize=8.3, fontweight="bold", color="#1E293B",
+                     xy=(r["CAA_1.4A_PerRes"], r["Plaque_1.4A_PerRes"]),
+                     xytext=(r["CAA_1.4A_PerRes"] + dx, r["Plaque_1.4A_PerRes"] + dy),
+                     fontsize=8.2, fontweight="bold", color="#1E293B",
                      arrowprops=dict(arrowstyle="-", color="#64748B", lw=0.8))
 
     cbar = fig.colorbar(sc, ax=ax1, fraction=0.036, pad=0.02)
     cbar.set_label("Published Phase 3 ARIA-E (%)", fontsize=9.5)
-    ax1.set_xlim(-3, 52)
-    ax1.set_ylim(0, 74)
-    ax1.set_xlabel("Multi-Layer CAA Interior-Rung Exposure at 5.0 Å (Å²/res)")
-    ax1.set_ylabel("Plaque Interior-Rung Exposure at 5.0 Å (Å²/res)")
-    ax1.set_title("A. Interior-Rung Clinical Phase 3 Audit (5.0 Å, 8QN7 excl.)")
+    ax1.set_xlim(0, 49)
+    ax1.set_ylim(10, 75)
+    ax1.set_xlabel("Multi-Layer CAA Interior-Rung SASA at 1.4 Å (Å²/res)")
+    ax1.set_ylabel("Plaque Interior-Rung SASA at 1.4 Å (Å²/res)")
+    ax1.set_title("A. Interior-Rung Clinical Phase 3 Audit (1.4 Å, 8QN7 excl.)")
 
-    # Panel B: Scale-Free Fraction f at 5.0 A (%) — clean dynamic range!
     names = list(df["Antibody"])
-    y = np.arange(len(names))
-    h = 0.36
-    p_f = df["Plaque_Frac_5A_Mean"].fillna(0).values * 100.0
-    v_f = df["CAA_Frac_5A_Mean"].fillna(0).values * 100.0
+    y = np.arange(len(names)); h = 0.36
+    p_f = df["Plaque_Frac_1.4A"].fillna(0).values * 100.0
+    v_f = df["CAA_Frac_1.4A"].fillna(0).values * 100.0
     ax2.barh(y - h/2, p_f, height=h, color=C_PLAQUE, label="Plaque Aβ42 (4 multi-layer interior rungs)")
     ax2.barh(y + h/2, v_f, height=h, color=C_CAA, label="CAA Aβ40 (4 multi-layer rungs, 8QN7 excl.)")
-    ax2.text(0.06, len(names) - 1 + h/2, "0.0% in 8BG0 (n=1); 4/5 unres.; I41–A42 seq-abs.",
+    ax2.text(2.2, len(names) - 1 + h/2, "8BG0 V40 only (n=1); 4/5 unres.",
              va="center", fontsize=7.9, color=C_VHH, fontweight="bold")
     ax2.set_yticks(y); ax2.set_yticklabels(names, fontsize=9.0)
     ax2.invert_yaxis()
-    ax2.set_xlabel("Mean Scale-Free Accessible Fraction f at 5.0 Å (%)")
-    ax2.set_title("B. Interior-Rung Accessible Fraction f (5.0 Å)")
+    ax2.set_xlabel("Mean Scale-Free Accessible Fraction f at 1.4 Å (%)")
+    ax2.set_title("B. Interior-Rung Accessible Fraction f (1.4 Å)")
     ax2.legend(frameon=True, fontsize=8.3, loc="upper right")
 
     fig.tight_layout(pad=1.5)
