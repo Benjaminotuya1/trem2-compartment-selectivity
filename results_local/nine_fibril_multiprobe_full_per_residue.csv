@@ -1,0 +1,379 @@
+PDB,Compartment,Polymorph,ResID,ResName,Resolved,SASA_1.4A,SASA_3.0A,SASA_5.0A,SASA_8.0A
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),1,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),2,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),3,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),4,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),5,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),6,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),7,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),8,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),9,GLY,True,104.71,157.87,206.52,323.89
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),10,TYR,True,139.12,174.02,246.42,365.46
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),11,GLU,True,103.55,114.09,136.33,172.02
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),12,VAL,True,55.98,47.71,38.19,12.32
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),13,HIS,True,73.08,84.64,113.1,140.88
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),14,HIS,True,120.44,134.59,163.78,181.91
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),15,GLN,True,84.73,89.99,94.61,127.05
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),16,LYS,True,144.38,160.2,169.29,167.18
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),17,LEU,True,65.92,67.95,67.58,73.9
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),18,VAL,True,57.75,44.89,41.73,29.66
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),19,PHE,True,68.02,59.67,56.74,71.86
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),20,PHE,True,56.61,56.39,47.01,61.58
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),21,ALA,True,61.77,50.2,44.07,49.27
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),22,GLU,True,116.31,155.3,222.94,314.11
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),23,ASP,True,97.3,114.64,136.8,166.54
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),24,VAL,True,19.29,1.45,0.0,0.0
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),25,GLY,True,55.71,58.93,47.61,41.52
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),26,SER,True,85.99,101.92,118.1,167.45
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),27,ASN,True,16.55,5.46,0.0,0.0
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),28,LYS,True,148.84,180.68,246.5,316.56
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),29,GLY,True,20.73,12.83,11.49,0.0
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),30,ALA,True,34.96,29.42,25.04,5.93
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),31,ILE,True,35.22,33.25,38.19,43.11
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),32,ILE,True,36.16,21.5,13.91,5.93
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),33,GLY,True,21.83,22.73,19.48,17.8
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),34,LEU,True,31.45,27.47,20.57,12.32
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),35,MET,True,81.71,88.5,86.74,54.97
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),36,VAL,True,13.84,8.67,0.0,0.0
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),37,GLY,True,31.3,8.4,0.0,0.0
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),38,GLY,True,30.06,9.36,0.0,0.0
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),39,VAL,True,14.47,2.89,0.0,0.0
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),40,VAL,True,54.62,52.01,42.36,18.02
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),41,ILE,True,23.9,0.0,0.0,0.0
+7Q4B,Plaque_Abeta42,Type I (Sporadic AD),42,ALA,True,111.08,129.71,128.61,124.79
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),1,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),2,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),3,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),4,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),5,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),6,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),7,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),8,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),9,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),10,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),11,ABSENT,False,0.0,0.0,0.0,0.0
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),12,VAL,True,139.87,197.7,286.45,405.04
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),13,HIS,True,86.88,112.4,145.34,214.02
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),14,HIS,True,75.53,66.17,47.38,53.46
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),15,GLN,True,69.29,81.7,84.4,143.3
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),16,LYS,True,94.92,115.91,149.14,181.15
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),17,LEU,True,21.36,4.25,0.0,0.0
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),18,VAL,True,37.75,32.09,25.04,11.86
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),19,PHE,True,54.09,50.6,58.76,55.42
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),20,PHE,True,60.55,51.21,56.42,60.0
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),21,ALA,True,42.1,41.2,42.2,35.82
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),22,GLU,True,91.33,109.76,139.11,183.88
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),23,ASP,True,106.71,141.27,206.2,314.61
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),24,VAL,True,65.96,53.81,48.08,47.68
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),25,GLY,True,59.22,85.29,89.81,106.77
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),26,SER,True,41.08,34.7,29.38,18.47
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),27,ASN,True,78.86,95.06,117.92,118.93
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),28,LYS,True,52.51,33.97,20.31,6.16
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),29,GLY,True,16.74,13.37,5.56,0.0
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),30,ALA,True,9.43,0.0,0.0,0.0
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),31,ILE,True,75.57,68.72,70.18,71.41
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),32,ILE,True,32.08,20.24,11.75,6.16
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),33,GLY,True,33.35,32.53,23.11,24.44
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),34,LEU,True,84.97,75.7,74.83,78.7
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),35,MET,True,7.29,1.51,0.0,0.0
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),36,VAL,True,97.02,124.59,163.6,208.93
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),37,GLY,True,50.63,56.89,68.33,78.47
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),38,GLY,True,46.88,60.81,81.22,128.19
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),39,VAL,True,106.64,132.14,167.32,242.7
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),40,VAL,True,47.17,44.82,35.26,30.79
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),41,ILE,True,124.91,156.48,164.35,170.16
+7Q4M,Plaque_Abeta42,Type II (FAD/AD),42,ALA,True,40.36,4.34,0.0,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,1,ABSENT,False,0.0,0.0,0.0,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,2,ABSENT,False,0.0,0.0,0.0,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,3,ABSENT,False,0.0,0.0,0.0,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,4,ABSENT,False,0.0,0.0,0.0,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,5,ABSENT,False,0.0,0.0,0.0,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,6,ABSENT,False,0.0,0.0,0.0,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,7,ABSENT,False,0.0,0.0,0.0,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,8,ABSENT,False,0.0,0.0,0.0,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,9,ABSENT,False,0.0,0.0,0.0,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,10,ABSENT,False,0.0,0.0,0.0,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,11,ABSENT,False,0.0,0.0,0.0,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,12,VAL,True,126.51,184.59,235.18,299.03
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,13,HIS,True,133.39,181.19,258.08,358.57
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,14,HIS,True,65.94,63.43,84.16,116.44
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,15,GLN,True,88.82,79.05,66.78,65.25
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,16,LYS,True,105.19,128.33,129.98,149.61
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,17,LEU,True,93.67,111.5,112.4,151.92
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,18,VAL,True,42.14,23.13,14.69,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,19,PHE,True,88.24,79.01,68.96,66.61
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,20,PHE,True,94.16,102.61,106.06,114.51
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,21,ALA,True,25.79,21.69,20.57,24.63
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,22,GLU,True,134.54,165.9,186.28,238.93
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,23,ASP,True,51.64,51.46,53.02,71.18
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,24,VAL,True,84.91,117.11,164.53,252.49
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,25,GLY,True,69.36,81.61,94.07,126.45
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,26,SER,True,70.11,76.44,102.95,148.29
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,27,ASN,True,48.67,30.75,16.69,17.8
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,28,LYS,True,74.67,62.52,48.39,35.82
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,29,GLY,True,16.24,8.02,5.56,5.93
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,30,ALA,True,29.42,5.78,0.0,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,31,ILE,True,62.76,55.71,41.73,35.59
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,32,ILE,True,40.88,14.46,14.69,6.16
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,33,GLY,True,40.52,35.51,30.94,35.85
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,34,LEU,True,49.87,25.41,8.35,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,35,MET,True,44.07,25.08,8.9,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,36,VAL,True,63.72,20.06,5.56,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,37,GLY,True,22.29,1.45,0.0,0.0
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,38,GLY,True,53.27,47.26,26.44,6.16
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,39,VAL,True,115.25,141.99,161.1,175.19
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,40,VAL,True,54.72,47.71,55.82,43.11
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,41,ILE,True,73.15,71.29,69.86,67.17
+8EZD,Plaque_Abeta42,Parenchymal Abeta42,42,ALA,True,118.27,167.58,239.1,380.03
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,1,ASP,True,118.23,160.07,212.25,291.44
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,2,ALA,True,52.63,34.23,19.48,0.0
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,3,GLU,True,61.88,24.07,5.56,0.0
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,4,PHE,True,122.48,113.02,34.63,0.0
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,5,ARG,True,119.01,153.03,214.32,293.06
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,6,HIS,True,104.35,98.31,44.07,24.63
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,7,ASP,True,73.13,69.04,47.66,18.02
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,8,SER,True,21.08,4.03,0.0,0.0
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,9,GLY,True,66.36,81.77,100.63,100.84
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,10,TYR,True,115.8,156.71,228.97,344.0
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,11,GLU,True,92.24,113.1,124.5,130.95
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,12,VAL,True,79.49,68.61,58.74,53.39
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,13,HIS,True,104.89,130.2,170.87,238.28
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,14,HIS,True,92.82,81.18,59.39,41.82
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,15,GLN,True,103.21,98.42,121.17,149.35
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,16,LYS,True,65.89,41.6,38.95,29.66
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,17,LEU,True,76.66,86.75,99.89,123.16
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,18,VAL,True,49.9,40.48,30.61,17.8
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,19,PHE,True,108.74,124.34,164.53,252.49
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,20,PHE,True,73.81,64.26,56.11,35.82
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,21,ALA,True,28.99,25.37,14.53,0.0
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,22,GLU,True,126.74,169.64,242.99,367.99
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,23,ASP,True,44.14,18.83,5.59,0.0
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,24,VAL,True,9.65,4.25,0.0,0.0
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,25,GLY,True,9.36,0.0,0.0,0.0
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,26,SER,True,37.56,34.7,20.57,12.32
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,27,ASN,True,68.37,59.18,55.65,59.32
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,28,LYS,True,114.6,141.56,174.8,247.76
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,29,GLY,True,71.63,87.53,98.96,140.88
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,30,ALA,True,33.09,34.77,33.39,35.59
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,31,ILE,True,110.07,128.68,158.65,184.75
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,32,ILE,True,74.13,60.03,72.81,53.39
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,33,GLY,True,36.1,36.14,23.5,0.0
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,34,LEU,True,75.14,74.16,87.65,77.57
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,35,MET,True,52.85,38.34,17.89,6.29
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,36,VAL,True,66.52,54.01,48.08,47.91
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,37,GLY,True,9.78,1.45,0.0,0.0
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,38,GLY,True,44.13,42.92,55.69,55.42
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,39,VAL,True,85.63,94.69,105.44,138.02
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,40,VAL,True,59.58,56.53,45.76,30.11
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,41,ILE,True,80.91,95.56,84.42,128.19
+8EZE,Plaque_Abeta42,Parenchymal Abeta42,42,ALA,True,111.49,150.89,200.5,215.81
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,1,ASP,True,143.71,157.17,139.32,106.88
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,2,ALA,True,5.45,0.0,0.0,0.0
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,3,GLU,True,122.41,92.95,78.22,83.27
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,4,PHE,True,37.45,24.58,11.75,12.32
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,5,ARG,True,88.8,45.41,34.32,11.86
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,6,HIS,True,22.98,11.57,5.88,0.0
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,7,ASP,True,85.39,84.77,72.65,41.52
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,8,SER,True,15.84,8.02,0.0,0.0
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,9,GLY,True,37.48,43.1,29.25,18.47
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,10,TYR,True,188.03,253.25,311.68,368.4
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,11,GLU,True,22.86,7.01,0.0,0.0
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,12,VAL,True,123.36,162.21,211.83,299.03
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,13,HIS,True,42.43,27.18,17.63,12.32
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,14,HIS,True,118.31,153.06,197.71,269.64
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,15,GLN,True,80.03,92.48,102.95,130.5
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,16,LYS,True,60.34,60.26,68.82,78.92
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,17,LEU,True,83.7,96.32,91.68,96.72
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,18,VAL,True,18.24,4.34,0.0,0.0
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,19,PHE,True,87.34,76.91,74.52,66.38
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,20,PHE,True,74.85,88.19,96.96,141.64
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,21,ALA,True,45.79,43.01,50.08,59.32
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,22,GLU,True,65.4,54.36,42.36,41.75
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,23,ASP,True,6.21,0.0,0.0,0.0
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,24,VAL,True,74.1,63.68,53.8,41.52
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,25,GLY,True,37.33,49.58,63.99,71.18
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,26,SER,True,27.36,25.73,25.04,17.8
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,27,ASN,True,54.92,48.54,47.48,53.39
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,28,LYS,True,102.16,119.54,145.21,195.55
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,29,GLY,True,66.05,81.52,95.5,122.33
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,30,ALA,True,31.89,32.09,36.17,47.45
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,31,ILE,True,69.61,69.4,85.2,98.53
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,32,ILE,True,78.36,70.6,65.08,65.7
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,33,GLY,True,40.9,44.13,38.95,53.39
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,34,LEU,True,69.19,80.96,91.08,123.16
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,35,MET,True,85.14,95.82,99.53,116.12
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,36,VAL,True,58.49,63.61,79.33,98.53
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,37,GLY,True,49.48,63.1,74.99,85.42
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,38,GLY,True,83.3,117.4,174.66,268.59
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,39,ABSENT,False,0.0,0.0,0.0,0.0
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,40,ABSENT,False,0.0,0.0,0.0,0.0
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,41,ABSENT,False,0.0,0.0,0.0,0.0
+8QN6,Vessel_CAA_Abeta40,CAA Type 2,42,ABSENT,False,0.0,0.0,0.0,0.0
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,1,ASP,True,198.79,297.68,385.41,569.6
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,2,ALA,True,71.22,79.15,78.84,119.99
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,3,GLU,True,177.53,232.2,285.35,368.22
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,4,PHE,True,111.38,111.75,102.97,120.45
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,5,ARG,True,190.71,221.69,282.15,419.28
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,6,HIS,True,97.42,96.75,67.6,71.26
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,7,ASP,True,100.9,113.88,123.36,154.68
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,8,SER,True,73.96,79.33,102.34,96.27
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,9,GLY,True,63.55,61.26,57.51,48.81
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,10,TYR,True,229.18,357.3,538.02,821.66
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,11,GLU,True,77.26,72.21,55.65,47.45
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,12,VAL,True,138.1,191.78,262.87,417.85
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,13,HIS,True,108.08,110.08,142.38,156.86
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,14,HIS,True,170.47,267.33,392.61,536.33
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,15,GLN,True,147.64,194.74,262.92,380.98
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,16,LYS,True,110.67,115.03,117.94,95.13
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,17,LEU,True,140.52,184.51,197.61,195.7
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,18,VAL,True,70.2,46.33,27.82,47.45
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,19,PHE,True,158.44,162.21,151.22,256.83
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,20,PHE,True,122.06,113.06,133.59,158.75
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,21,ALA,True,54.42,54.36,50.08,47.45
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,22,GLU,True,101.62,82.66,50.7,59.77
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,23,ASP,True,93.31,86.52,84.09,83.5
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,24,VAL,True,113.51,124.62,167.91,207.57
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,25,GLY,True,85.03,125.27,183.2,290.31
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,26,SER,True,58.88,49.88,34.32,36.04
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,27,ASN,True,114.45,140.68,167.97,214.59
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,28,LYS,True,178.9,214.99,246.48,290.6
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,29,GLY,True,82.16,113.55,148.52,144.7
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,30,ALA,True,57.83,61.01,68.33,60.68
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,31,ILE,True,138.84,175.4,237.18,292.42
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,32,ILE,True,126.92,147.54,185.54,255.93
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,33,GLY,True,84.58,111.24,126.0,193.51
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,34,LEU,True,123.48,140.49,161.42,182.93
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,35,MET,True,182.77,252.78,365.23,518.54
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,36,VAL,True,111.76,118.84,127.72,170.16
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,37,GLY,True,92.99,140.66,203.85,348.19
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,38,GLY,True,106.4,184.97,301.26,541.25
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,39,ABSENT,False,0.0,0.0,0.0,0.0
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,40,ABSENT,False,0.0,0.0,0.0,0.0
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,41,ABSENT,False,0.0,0.0,0.0,0.0
+8QN7,Vessel_CAA_Abeta40,CAA Type 3,42,ABSENT,False,0.0,0.0,0.0,0.0
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,1,ASP,True,153.79,222.35,300.04,339.24
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,2,ALA,True,35.47,17.6,13.91,5.93
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,3,GLU,True,122.68,144.13,187.82,243.65
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,4,PHE,True,105.95,119.25,130.03,133.67
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,5,ARG,True,104.21,115.45,165.8,232.8
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,6,HIS,True,84.05,87.72,85.81,78.24
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,7,ASP,True,63.87,67.4,80.84,100.84
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,8,SER,True,77.39,95.61,132.51,126.15
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,9,GLY,True,26.75,29.82,32.16,12.32
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,10,TYR,True,141.94,193.7,279.8,419.48
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,11,GLU,True,54.91,52.37,50.08,41.52
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,12,VAL,True,64.16,70.84,88.14,86.21
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,13,HIS,True,52.14,44.27,44.67,35.59
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,14,HIS,True,109.69,115.4,145.97,151.73
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,15,GLN,True,17.67,4.34,0.0,0.0
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,16,LYS,True,48.0,38.35,16.72,11.86
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,17,LEU,True,11.95,1.45,0.0,0.0
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,18,VAL,True,56.01,40.13,30.61,17.8
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,19,PHE,True,47.17,31.81,17.63,24.63
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,20,PHE,True,48.36,25.64,16.69,5.93
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,21,ALA,True,6.92,0.0,0.0,0.0
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,22,GLU,True,34.52,15.05,0.0,0.0
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,23,ASP,True,84.91,78.64,64.62,53.39
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,24,VAL,True,40.25,18.8,20.57,18.47
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,25,GLY,True,19.0,14.0,20.18,12.13
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,26,SER,True,30.97,25.41,22.26,17.8
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,27,ASN,True,33.28,26.85,25.04,23.73
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,28,LYS,True,77.97,42.43,22.26,11.86
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,29,GLY,True,57.31,59.24,64.77,41.75
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,30,ALA,True,26.97,27.47,23.5,24.63
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,31,ILE,True,113.16,139.38,193.27,255.47
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,32,ILE,True,46.54,33.25,32.32,30.79
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,33,GLY,True,39.34,25.39,17.24,18.29
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,34,LEU,True,84.01,79.48,71.11,72.31
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,35,MET,True,74.7,75.86,88.49,92.5
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,36,VAL,True,84.24,91.3,86.12,72.54
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,37,GLY,True,48.63,61.73,80.69,136.43
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,38,GLY,True,94.88,148.77,214.77,397.34
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,39,ABSENT,False,0.0,0.0,0.0,0.0
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,40,ABSENT,False,0.0,0.0,0.0,0.0
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,41,ABSENT,False,0.0,0.0,0.0,0.0
+8FF2,Vessel_CAA_Abeta40,Meningocortical CAA,42,ABSENT,False,0.0,0.0,0.0,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,1,ABSENT,False,0.0,0.0,0.0,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,2,ABSENT,False,0.0,0.0,0.0,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,3,ABSENT,False,0.0,0.0,0.0,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,4,ABSENT,False,0.0,0.0,0.0,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,5,ABSENT,False,0.0,0.0,0.0,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,6,ABSENT,False,0.0,0.0,0.0,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,7,ABSENT,False,0.0,0.0,0.0,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,8,ABSENT,False,0.0,0.0,0.0,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,9,ABSENT,False,0.0,0.0,0.0,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,10,ABSENT,False,0.0,0.0,0.0,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,11,ABSENT,False,0.0,0.0,0.0,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,12,ABSENT,False,0.0,0.0,0.0,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,13,ABSENT,False,0.0,0.0,0.0,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,14,ABSENT,False,0.0,0.0,0.0,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,15,GLN,True,165.04,224.45,290.75,470.07
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,16,LYS,True,115.3,155.66,222.01,294.19
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,17,LEU,True,61.86,60.57,59.21,60.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,18,VAL,True,55.35,40.48,17.63,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,19,PHE,True,77.61,80.92,88.9,90.56
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,20,PHE,True,74.85,82.41,111.65,117.01
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,21,ALA,True,47.9,47.56,47.77,65.48
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,22,GLU,True,73.42,87.68,103.41,142.36
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,23,ASP,True,35.57,20.15,16.72,11.86
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,24,VAL,True,43.78,36.76,33.7,41.98
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,25,GLY,True,43.05,26.74,16.69,23.73
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,26,SER,True,31.86,31.81,38.19,49.27
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,27,ASN,True,76.32,77.26,86.98,124.98
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,28,LYS,True,110.82,139.08,171.08,216.71
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,29,GLY,True,45.7,52.8,54.08,66.27
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,30,ALA,True,49.84,53.49,67.58,86.21
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,31,ILE,True,60.76,44.67,50.24,59.32
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,32,ILE,True,54.09,46.27,47.01,30.79
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,33,GLY,True,18.55,14.0,11.49,18.1
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,34,LEU,True,56.12,56.42,51.64,60.22
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,35,MET,True,76.1,79.52,96.96,110.85
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,36,VAL,True,48.97,41.78,38.95,47.45
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,37,GLY,True,66.79,95.23,139.74,213.77
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,38,GLY,True,29.35,31.81,23.5,6.16
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,39,VAL,True,102.59,122.99,160.15,232.24
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,40,ABSENT,False,0.0,0.0,0.0,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,41,ABSENT,False,0.0,0.0,0.0,0.0
+8FF3,Vessel_CAA_Abeta40,Meningocortical CAA,42,ABSENT,False,0.0,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,1,ABSENT,False,0.0,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,2,ABSENT,False,0.0,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,3,ABSENT,False,0.0,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,4,ABSENT,False,0.0,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,5,ABSENT,False,0.0,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,6,ABSENT,False,0.0,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,7,ABSENT,False,0.0,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,8,ABSENT,False,0.0,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,9,ABSENT,False,0.0,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,10,ABSENT,False,0.0,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,11,GLU,True,103.45,113.8,114.93,160.98
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,12,VAL,True,17.61,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,13,HIS,True,20.07,14.46,11.75,6.16
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,14,HIS,True,60.37,50.5,42.9,36.38
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,15,GLN,True,11.7,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,16,LYS,True,42.59,4.06,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,17,LEU,True,1.89,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,18,VAL,True,45.14,23.13,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,19,PHE,True,5.45,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,20,PHE,True,5.52,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,21,ALA,True,54.07,45.86,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,22,GLY,True,12.44,4.34,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,23,ASP,True,10.26,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,24,VAL,True,3.63,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,25,GLY,True,1.14,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,26,SER,True,6.22,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,27,ASN,True,1.26,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,28,LYS,True,76.41,76.4,81.31,77.45
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,29,GLY,True,15.44,10.12,2.94,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,30,ALA,True,35.53,26.02,20.57,18.47
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,31,ILE,True,2.52,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,32,ILE,True,13.84,1.45,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,33,GLY,True,3.66,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,34,LEU,True,10.69,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,35,MET,True,44.9,37.59,32.32,36.95
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,36,VAL,True,37.45,13.01,2.94,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,37,GLY,True,75.16,75.21,84.27,91.47
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,38,GLY,True,0.0,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,39,VAL,True,0.0,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,40,VAL,True,0.0,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,41,ABSENT,False,0.0,0.0,0.0,0.0
+8BG0,Vessel_CAA_Abeta40,Vascular Abeta40,42,ABSENT,False,0.0,0.0,0.0,0.0

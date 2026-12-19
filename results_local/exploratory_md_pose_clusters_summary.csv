@@ -1,0 +1,11 @@
+Campaign,Variant,Fibril,N_Replicates,Median_dH_OBC2,IQR_dH_OBC2,Min_dH_OBC2,Max_dH_OBC2,Mean_dH_OBC2,SD_dH_OBC2,All_Bound_100pct_Count,Min_Bound_Frac,Pose_Deep_le_m70,Pose_Mid_m70_m55,Pose_Periph_gt_m55,Median_vdW,Median_Elec_GB
+Primary_64rep,TREM2_WT,7Q4B,8,-67.94,36.35,-96.07,-40.13,-67.85,22.14,8,1.0,3,2,3,,
+Primary_64rep,TREM2_WT,8QN6,8,-21.36,9.13,-34.52,-1.0,-20.11,10.27,7,0.8,0,0,8,,
+Primary_64rep,TREM2_R47H,7Q4B,8,-45.09,30.16,-75.56,-35.54,-51.86,16.83,8,1.0,2,1,5,,
+Primary_64rep,TREM2_R47H,8QN6,8,-7.47,9.52,-24.6,2.98,-10.13,8.47,8,1.0,0,0,8,,
+Primary_64rep,TREM2_R62A_R76A,7Q4B,8,-59.49,16.1,-71.43,-36.55,-56.84,11.85,8,1.0,1,4,3,,
+Primary_64rep,TREM2_R62A_R76A,8QN6,8,-9.7,7.42,-25.31,-4.15,-12.23,6.77,8,1.0,0,0,8,,
+Primary_64rep,TREM2_W44S_L71S_F74S,7Q4B,8,-60.62,18.35,-64.95,-30.56,-53.81,13.35,8,1.0,0,5,3,,
+Primary_64rep,TREM2_W44S_L71S_F74S,8QN6,8,-18.42,6.5,-24.68,-9.79,-17.79,5.24,8,1.0,0,0,8,,
+Polymorph_Replication_16rep,TREM2_WT,7Q4M,8,-26.09,18.2,-55.22,-12.08,-28.43,14.68,8,1.0,0,1,7,-32.06,2.11
+Polymorph_Replication_16rep,TREM2_WT,8FF2,8,-9.76,15.96,-25.04,-0.04,-10.64,9.4,8,1.0,0,0,8,-21.31,13.32

@@ -1,0 +1,9 @@
+Corona_Thickness_A,TREM2_Direct_Clearance_A,TREM2_Accessible_Continuous_Coat,VHH_CDR3_Clearance_A,VHH_Accessible_Continuous_Coat,IgG_Fab_Clearance_A,IgG_Accessible_Continuous_Coat,Min_Gap_Diameter_TREM2_A,Min_Gap_Diameter_VHH_A,Min_Gap_Diameter_IgG_Fab_A
+0,8.0,True,16.0,True,10.0,True,36.6,25.0,50.0
+5,3.0,True,11.0,True,5.0,True,36.6,25.0,50.0
+10,-2.0,False,6.0,True,0.0,True,36.6,25.0,50.0
+15,-7.0,False,1.0,True,-5.0,False,36.6,25.0,50.0
+20,-12.0,False,-4.0,False,-10.0,False,36.6,25.0,50.0
+25,-17.0,False,-9.0,False,-15.0,False,36.6,25.0,50.0
+30,-22.0,False,-14.0,False,-20.0,False,36.6,25.0,50.0
+35,-27.0,False,-19.0,False,-25.0,False,36.6,25.0,50.0
