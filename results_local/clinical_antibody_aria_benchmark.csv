@@ -1,9 +1,0 @@
-Antibody,Trial,Isotype,Epitope,Phase3_ARIA_E_pct,Plaque_8A_Total,CAA_8A_Total,Plaque_8A_PerRes,CAA_8A_PerRes,Plaque_5A_PerRes,CAA_5A_PerRes,Plaque_Folds_Hit_n4,CAA_Folds_Hit_n5,Selectivity_Index_P_minus_V_8A
-Aducanumab,EMERGE/ENGAGE,IgG1,E3-D7 (N-term),35.2,83.9,414.4,16.8,82.9,17.3,68.6,1,3,-66.1
-Gantenerumab,GRADUATE I/II,IgG1,E3-S8 + H13-F20,24.9,955.1,1248.1,68.2,89.2,58.0,73.5,4,5,-20.9
-Donanemab,TRAILBLAZER-ALZ 2,IgG1,pE3-D7 (N3pG),24.0,83.9,414.4,16.8,82.9,17.3,68.6,1,3,-66.1
-Bapineuzumab,Studies 301/302,IgG1,D1-R5 (N-term),15.3,146.1,553.4,29.2,110.7,24.3,87.8,1,3,-81.5
-Lecanemab,Clarity AD,IgG1,D1-G9 (Protofibril),12.6,263.0,703.1,29.2,78.1,24.6,66.4,2,3,-48.9
-Solanezumab,EXPEDITION3,IgG1,K16-A21 (Mid-region),0.9,441.0,386.4,73.5,64.4,67.3,56.3,4,4,9.1
-Crenezumab,CREAD/CREAD2,IgG4,H13-V24 (Mid-region),0.3,1387.9,964.1,115.7,80.3,92.3,66.3,4,5,35.3
-V40-I41-A42 Gate (Proposed),In Silico Design,VHH-TREM2,V40-I41-A42 (C-term),,302.0,0.0,100.7,0.0,88.8,0.0,4,0,100.7
