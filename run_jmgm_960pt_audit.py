@@ -82,11 +82,34 @@ def compute_960pt_fibril(pid, comp, desc, pts):
         coms.append(c)
 
     coms_arr = np.array(coms)
-    axis = int(np.argmax(coms_arr.var(axis=0))) if len(kept) > 1 else 0
-    order = np.argsort(coms_arr[:, axis])
-    ordered = [kept[i] for i in order]
-    n_ch = len(ordered)
-    int_idx = set(range(max(0, n_ch // 2 - 1), min(n_ch, n_ch // 2 + 1))) if n_ch >= 4 else set(range(n_ch))
+    # All 9 RCSB Biological Assembly 1 (_asm1.cif) structures stack cross-beta rungs along the Z-axis (axis=2).
+    # Group chains into protofilament columns by XY proximity (<8 A) and select ONLY the strictly sandwiched
+    # middle Z-layer chain(s) in each protofilament column (eliminating ALL fibril-end artifacts!).
+    n_ch = len(kept)
+    if n_ch <= 1:
+        int_idx = {0}
+    else:
+        cols = []
+        for idx in range(n_ch):
+            xy = coms_arr[idx, :2]
+            placed = False
+            for col in cols:
+                if np.linalg.norm(xy - coms_arr[col[0], :2]) < 8.0:
+                    col.append(idx); placed = True; break
+            if not placed:
+                cols.append([idx])
+        int_idx = set()
+        for col in cols:
+            col_sorted = sorted(col, key=lambda k: coms_arr[k, 2])
+            m = len(col_sorted)
+            if m <= 2:
+                int_idx.update(col_sorted)
+            elif m % 2 == 1:
+                int_idx.add(col_sorted[m // 2])
+            else:
+                int_idx.add(col_sorted[m // 2 - 1])
+                int_idx.add(col_sorted[m // 2])
+    ordered = kept
 
     xyz, rad, is_int, rids, ch_ids = [], [], [], [], []
     all_rids = {}
@@ -104,6 +127,7 @@ def compute_960pt_fibril(pid, comp, desc, pts):
                 rids.append(rid)
                 ch_ids.append(ci)
 
+    print(f"  [{pid}] n_ch={n_ch}, interior_rung_chains={[ordered[i][0] for i in sorted(int_idx)]}")
     xyz = np.array(xyz); rad = np.array(rad); is_int = np.array(is_int)
     rids = np.array(rids); ch_ids = np.array(ch_ids)
     int_indices = np.where(is_int)[0]
@@ -210,25 +234,35 @@ def run_clean_clinical_quadrant(df_per):
         # AND explicitly report how many multi-chain fibrils resolve & expose the epitope (f_8A >= 0.01)!
         p_vals_sasa, v_vals_sasa = [], []
         p_vals_f, v_vals_f = [], []
+        p_vals_sasa5, v_vals_sasa5 = [], []
+        p_vals_f5, v_vals_f5 = [], []
         p_res_n, v_res_n, p_exp_n, v_exp_n = 0, 0, 0, 0
         for (pid, comp), grp in sub.groupby(["PDB", "Compartment"]):
             res_grp = grp[grp["Resolved"]]
             if not res_grp.empty:
                 mean_sasa = float(res_grp["SASA_8.0A"].mean())
                 mean_f = float(res_grp["Frac_8.0A"].mean())
+                mean_sasa5 = float(res_grp["SASA_5.0A"].mean())
+                mean_f5 = float(res_grp["Frac_5.0A"].mean())
                 if comp == "Plaque_Abeta42":
                     p_res_n += 1
                     p_vals_sasa.append(mean_sasa); p_vals_f.append(mean_f)
-                    if mean_f >= 0.01: p_exp_n += 1
+                    p_vals_sasa5.append(mean_sasa5); p_vals_f5.append(mean_f5)
+                    if mean_f5 >= 0.01: p_exp_n += 1
                 else:
                     v_res_n += 1
                     v_vals_sasa.append(mean_sasa); v_vals_f.append(mean_f)
-                    if mean_f >= 0.01: v_exp_n += 1
+                    v_vals_sasa5.append(mean_sasa5); v_vals_f5.append(mean_f5)
+                    if mean_f5 >= 0.01: v_exp_n += 1
         rows.append({
             "Antibody": name, "Trial": trial, "Isotype": isotype, "Epitope": ep_lbl,
             "Phase3_ARIA_E_pct": aria_e,
             "Plaque_Resolved_n4": p_res_n, "Plaque_Exposed_f01_n4": p_exp_n,
             "CAA_MultiLayer_Resolved_n4": v_res_n, "CAA_MultiLayer_Exposed_f01_n4": v_exp_n,
+            "Plaque_5A_Resolved_Mean": round(float(np.mean(p_vals_sasa5)), 1) if p_vals_sasa5 else np.nan,
+            "CAA_5A_Resolved_Mean": round(float(np.mean(v_vals_sasa5)), 1) if v_vals_sasa5 else np.nan,
+            "Plaque_Frac_5A_Mean": round(float(np.mean(p_vals_f5)), 4) if p_vals_f5 else np.nan,
+            "CAA_Frac_5A_Mean": round(float(np.mean(v_vals_f5)), 4) if v_vals_f5 else np.nan,
             "Plaque_8A_Resolved_Mean": round(float(np.mean(p_vals_sasa)), 1) if p_vals_sasa else np.nan,
             "CAA_8A_Resolved_Mean": round(float(np.mean(v_vals_sasa)), 1) if v_vals_sasa else np.nan,
             "Plaque_Frac_8A_Mean": round(float(np.mean(p_vals_f)), 4) if p_vals_f else np.nan,

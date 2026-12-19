@@ -1,9 +1,10 @@
 """
 Generate 5 sequential, print-legible (>=10.5 pt base font) 300-DPI figures + Graphical Abstract
-for Journal of Molecular Graphics and Modelling (JMGM, Elsevier).
-Strictly distinguishes RESOLVED vs. UNRESOLVED (gray) vs. SEQ_ABSENT (hatched) at 960-pt quadrature,
-excludes single-chain 8QN7 from multi-layer averages, drops confounded ARIA r-values, and integrates
-Perera et al. (2026) XL-MS ApoE-apex vs. basic-belt architecture.
+for Path B Journal of Molecular Graphics and Modelling (JMGM) manuscript:
+  Thesis: No static interior-rung Abeta fibril epitope cleanly separates parenchymal Abeta42 plaques
+  from vascular CAA Abeta40 across patient cryo-EM polymorphs (and fibril-end / single-chain artifacts
+  create false-positive gates); selectivity must therefore be engineered via format, fibril-end/protofibril
+  targeting, and ApoE-apex-sparing delivery rather than static linear epitope choice.
 """
 from pathlib import Path
 import numpy as np
@@ -71,10 +72,9 @@ def make_fig1():
                 seq_abs[i, r - 1] = True
 
     cmap = plt.cm.YlGnBu.copy()
-    cmap.set_bad(color="#E2E8F0")  # Light gray strictly for UNRESOLVED / SEQ_ABSENT
-    im = ax1.imshow(mat, aspect="auto", cmap=cmap, vmin=0, vmax=0.055)
+    cmap.set_bad(color="#E2E8F0")
+    im = ax1.imshow(mat, aspect="auto", cmap=cmap, vmin=0, vmax=0.030)
 
-    # Mark SEQ_ABSENT (I41-A42 in Abeta40) with diagonal hatching
     for i in range(len(order)):
         for j in range(42):
             if seq_abs[i, j]:
@@ -89,30 +89,32 @@ def make_fig1():
     ax1.set_xticks([0, 4, 9, 14, 19, 24, 29, 34, 39, 41])
     ax1.set_xticklabels(["1", "5", "10", "15", "20", "25", "30", "35", "40", "42"])
     ax1.set_xlabel("Aβ Residue Number (Gray = Unresolved; Hatched = Sequence-Absent)")
-    ax1.set_title("A. 960-Pt Scale-Free Accessible Fraction f (5.0 Å Probe)", pad=22)
+    ax1.set_title("A. Interior Z-Rung Scale-Free Fraction f (5.0 Å, 960-pt)", pad=22)
     cbar = fig.colorbar(im, ax=ax1, fraction=0.032, pad=0.02)
     cbar.set_label("Accessible Fraction f (0–1, 5.0 Å)", fontsize=9.5)
-    ax1.text(40.0, -0.62, "V40–A42\n(Plaque Gate)", color="#B45309", fontsize=8.8, fontweight="bold", ha="center", va="bottom")
+    ax1.text(40.0, -0.62, "V40–A42\n(Buried/Partial)", color="#B45309", fontsize=8.4, fontweight="bold", ha="center", va="bottom")
 
-    # Panel B: 960-point multi-probe SASA of ALA42 vs VAL40 in 4 plaque folds
-    probes = [1.4, 3.0, 5.0, 8.0]
-    styles = {
-        "7Q4B": (C_PLAQUE, "-", "o", "7Q4B (Type I) — ALA42"),
-        "8EZD": (C_VHH, "-", "s", "8EZD (Plaque) — ALA42"),
-        "8EZE": ("#2563EB", "--", "^", "8EZE (Plaque) — ALA42"),
-        "7Q4M": (C_MUT, "-", "D", "7Q4M (Type II) — ALA42"),
-    }
-    for pid, (col, ls, mk, lab) in styles.items():
-        sub = df_per[(df_per["PDB"] == pid) & (df_per["ResID"] == 42)].iloc[0]
-        ax2.plot(probes, [sub[f"SASA_{p}A"] for p in probes], color=col, ls=ls, marker=mk, lw=2.2, ms=6.5, label=lab)
-    sub40 = df_per[(df_per["PDB"] == "7Q4M") & (df_per["ResID"] == 40)].iloc[0]
-    ax2.plot(probes, [sub40[f"SASA_{p}A"] for p in probes], color=C_MUT, ls=":", marker="*", lw=2.4, ms=9.5, label="7Q4M (Type II) — VAL40")
-    ax2.set_xticks(probes)
-    ax2.set_xticklabels(["1.4 Å\n(Water)", "3.0 Å\n(Peptide)", "5.0 Å\n(VHH)", "8.0 Å\n(IgG Fab)"])
-    ax2.set_ylabel("Interior-Chain SASA (Å², 960-pt)")
-    ax2.set_ylim(-12, 410)
-    ax2.set_title("B. ALA42 Burial in 7Q4M vs. VAL40 Rescue (4/4)")
-    ax2.legend(frameon=True, fontsize=8.6, loc="upper left")
+    # Panel B: Interior-rung ALA42 & VAL40 SASA at 1.4 A vs 5.0 A (showing burial in true interior rungs!)
+    fibrils_b = ["7Q4B\n(Plq I)", "7Q4M\n(Plq II)", "8EZD\n(Plq)", "8EZE\n(Plq)", "8BG0\n(CAA)"]
+    x = np.arange(len(fibrils_b))
+    w = 0.20
+    sub_b = df_sum.set_index("PDB").loc[["7Q4B", "7Q4M", "8EZD", "8EZE", "8BG0"]]
+    v40_14 = sub_b["V40_SASA_1.4A"].fillna(0).values
+    v40_50 = sub_b["V40_SASA_5.0A"].fillna(0).values
+    a42_14 = sub_b["A42_SASA_1.4A"].fillna(0).values
+    a42_50 = sub_b["A42_SASA_5.0A"].fillna(0).values
+
+    ax2.bar(x - 1.5*w, v40_14, width=w, color="#93C5FD", edgecolor="#1E293B", lw=0.6, label="VAL40 (1.4 Å water)")
+    ax2.bar(x - 0.5*w, v40_50, width=w, color=C_PLAQUE, edgecolor="#1E293B", lw=0.6, label="VAL40 (5.0 Å VHH)")
+    ax2.bar(x + 0.5*w, a42_14, width=w, color="#FCD34D", edgecolor="#1E293B", lw=0.6, label="ALA42 (1.4 Å water)")
+    ax2.bar(x + 1.5*w, a42_50, width=w, color=C_MUT, edgecolor="#1E293B", lw=0.6, label="ALA42 (5.0 Å VHH)")
+    ax2.text(4 + 1.0*w, 4.0, "Seq.\nabs.", fontsize=8.0, color=C_CAA, fontweight="bold", ha="center")
+
+    ax2.set_xticks(x); ax2.set_xticklabels(fibrils_b, fontsize=9.0)
+    ax2.set_ylabel("Interior Z-Rung SASA (Å², 960-pt)")
+    ax2.set_ylim(0, 82)
+    ax2.set_title("B. Interior Z-Rung Burial: No Universal C-Term Gate")
+    ax2.legend(frameon=True, fontsize=8.2, loc="upper left")
 
     fig.tight_layout(pad=1.5)
     fig.savefig(FIG / "Figure_1_NineFibril_960pt_Landscape.png", bbox_inches="tight")
@@ -120,74 +122,72 @@ def make_fig1():
 
 
 def make_fig2():
-    """Figure 2: Clean Multi-Layer Clinical Phase 3 Antibody 2D Quadrant Map (NO r-value, 8QN7 excluded)."""
+    """Figure 2: Multi-Layer Interior Z-Rung Clinical Antibody Audit at 5.0 A (clean dynamic range, no star at zero)."""
     df = pd.read_csv(RES / "clinical_antibody_quadrant_multilayer_960pt.csv")
     clin = df.dropna(subset=["Phase3_ARIA_E_pct"]).copy()
     prop = df[df["Phase3_ARIA_E_pct"].isna()].iloc[0]
 
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.6, 5.2), gridspec_kw={"width_ratios": [1.25, 1.0]})
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.6, 5.2), gridspec_kw={"width_ratios": [1.18, 1.05]})
 
-    # Panel A: 2D Quadrant Map (CAA Multi-Layer 8.0 A SASA vs Plaque 8.0 A SASA)
-    ax1.axvspan(-8, 22, ymin=0.35, ymax=1.0, color="#F0FDFA", alpha=0.9, zorder=0)
-    ax1.axvspan(38, 134, ymin=0.0, ymax=1.0, color="#FEF2F2", alpha=0.55, zorder=0)
-    ax1.text(13, 226, "Unoccupied Low-CAA\nPlaque-Gate Quadrant", color=C_VHH, fontsize=9.0, fontweight="bold", ha="center", va="top")
-    ax1.text(86, 226, "All 7 Clinical Phase 3 mAbs\n(46–121 Å²/res on Multi-Layer CAA)", color="#991B1B", fontsize=9.0, fontweight="bold", ha="center", va="top")
+    # Panel A: 5.0 A Multi-Layer Interior-Rung SASA (Plaque vs CAA) for all 7 Phase 3 clinical mAbs
+    ax1.axvspan(12, 52, ymin=0.0, ymax=1.0, color="#FEF2F2", alpha=0.55, zorder=0)
+    ax1.text(32, 69, "All 7 Clinical Phase 3 mAbs\nExpose Multi-Layer CAA Interior Rungs",
+             color="#991B1B", fontsize=8.8, fontweight="bold", ha="center", va="top")
 
     sc = ax1.scatter(
-        clin["CAA_8A_Resolved_Mean"], clin["Plaque_8A_Resolved_Mean"],
+        clin["CAA_5A_Resolved_Mean"], clin["Plaque_5A_Resolved_Mean"],
         s=110 + clin["Phase3_ARIA_E_pct"] * 7.5,
         c=clin["Phase3_ARIA_E_pct"], cmap="YlOrRd", vmin=0, vmax=38,
         edgecolor="#1E293B", linewidth=1.1, zorder=4
     )
-    ax1.scatter([0.0], [prop["Plaque_8A_Resolved_Mean"]], s=300, marker="*",
-                color=C_VHH, edgecolor="#0F172A", linewidth=1.1, zorder=5)
+    # Plot V40-I41-A42 honestly as open diamond at exact 8BG0 V40=0.0 (n=1 resolved) & low plaque interior exposure!
+    ax1.scatter([0.0], [prop["Plaque_5A_Resolved_Mean"]], s=180, marker="D",
+                facecolor="white", edgecolor=C_VHH, linewidth=2.0, zorder=5)
+    ax1.annotate(f"V40–I41–A42\n(Plaque: {prop['Plaque_5A_Resolved_Mean']:.1f} Å²/res;\n8BG0 V40=0.0, 4/5 unres.)",
+                 xy=(0.0, prop["Plaque_5A_Resolved_Mean"]), xytext=(-2.0, 58.0),
+                 fontsize=8.0, fontweight="bold", color=C_VHH,
+                 arrowprops=dict(arrowstyle="->", color=C_VHH, lw=1.3))
 
     offsets = {
-        "Aducanumab":   (4, -22),
-        "Donanemab":    (-36, -10),
-        "Bapineuzumab": (-32, 16),
-        "Lecanemab":    (-36, -6),
-        "Gantenerumab": (-28, -22),
-        "Solanezumab":  (-10, -24),
-        "Crenezumab":   (-18, 16),
+        "Aducanumab":   (3, -8),
+        "Donanemab":    (-16, -9),
+        "Bapineuzumab": (3, 7),
+        "Lecanemab":    (4, 5),
+        "Gantenerumab": (4, 5),
+        "Solanezumab":  (-11, -8),
+        "Crenezumab":   (-15, 7),
     }
     for _, r in clin.iterrows():
         dx, dy = offsets[r["Antibody"]]
         ax1.annotate(f"{r['Antibody']} ({r['Phase3_ARIA_E_pct']:.1f}%)",
-                     xy=(r["CAA_8A_Resolved_Mean"], r["Plaque_8A_Resolved_Mean"]),
-                     xytext=(r["CAA_8A_Resolved_Mean"] + dx, r["Plaque_8A_Resolved_Mean"] + dy),
-                     fontsize=8.6, fontweight="bold", color="#1E293B",
+                     xy=(r["CAA_5A_Resolved_Mean"], r["Plaque_5A_Resolved_Mean"]),
+                     xytext=(r["CAA_5A_Resolved_Mean"] + dx, r["Plaque_5A_Resolved_Mean"] + dy),
+                     fontsize=8.3, fontweight="bold", color="#1E293B",
                      arrowprops=dict(arrowstyle="-", color="#64748B", lw=0.8))
-
-    ax1.annotate("V40–I41–A42 Gate\n(101.9 Å²/res plaque;\nI41–A42 absent in Aβ40)",
-                 xy=(0.0, prop["Plaque_8A_Resolved_Mean"]), xytext=(8, 138),
-                 fontsize=8.8, fontweight="bold", color=C_VHH,
-                 arrowprops=dict(arrowstyle="->", color=C_VHH, lw=1.3))
 
     cbar = fig.colorbar(sc, ax=ax1, fraction=0.036, pad=0.02)
     cbar.set_label("Published Phase 3 ARIA-E (%)", fontsize=9.5)
-    ax1.set_xlim(-10, 135)
-    ax1.set_ylim(25, 234)
-    ax1.set_xlabel("Multi-Layer CAA Aβ40 Exposure at 8.0 Å (Å²/res, 8QN7 excl.)")
-    ax1.set_ylabel("Plaque Aβ42 Exposure at 8.0 Å (Å²/res)")
-    ax1.set_title("A. Clinical Phase 3 Epitope Quadrant Map (960-pt)")
+    ax1.set_xlim(-3, 52)
+    ax1.set_ylim(0, 74)
+    ax1.set_xlabel("Multi-Layer CAA Interior-Rung Exposure at 5.0 Å (Å²/res)")
+    ax1.set_ylabel("Plaque Interior-Rung Exposure at 5.0 Å (Å²/res)")
+    ax1.set_title("A. Interior-Rung Clinical Phase 3 Audit (5.0 Å, 8QN7 excl.)")
 
-    # Panel B: Scale-Free Accessible Fraction f (8.0 A) Bar Comparison (Plaque vs Multi-Layer CAA)
+    # Panel B: Scale-Free Fraction f at 5.0 A (%) — clean dynamic range!
     names = list(df["Antibody"])
     y = np.arange(len(names))
     h = 0.36
-    p_f = df["Plaque_Frac_8A_Mean"].fillna(0).values * 100.0
-    v_f = df["CAA_Frac_8A_Mean"].fillna(0).values * 100.0
-    ax2.barh(y - h/2, p_f, height=h, color=C_PLAQUE, label="Plaque Aβ42 (4 multi-layer folds)")
-    ax2.barh(y + h/2, v_f, height=h, color=C_CAA, label="CAA Aβ40 (4 multi-layer folds, 8QN7 excl.)")
-    ax2.text(0.15, len(names) - 1 + h/2, "Seq-absent (I41–A42) / Unresolved (V40)",
-             va="center", fontsize=8.4, color=C_VHH, fontweight="bold")
-    ax2.set_yticks(y)
-    ax2.set_yticklabels(names, fontsize=9.0)
+    p_f = df["Plaque_Frac_5A_Mean"].fillna(0).values * 100.0
+    v_f = df["CAA_Frac_5A_Mean"].fillna(0).values * 100.0
+    ax2.barh(y - h/2, p_f, height=h, color=C_PLAQUE, label="Plaque Aβ42 (4 multi-layer interior rungs)")
+    ax2.barh(y + h/2, v_f, height=h, color=C_CAA, label="CAA Aβ40 (4 multi-layer rungs, 8QN7 excl.)")
+    ax2.text(0.06, len(names) - 1 + h/2, "0.0% in 8BG0 (n=1); 4/5 unres.; I41–A42 seq-abs.",
+             va="center", fontsize=7.9, color=C_VHH, fontweight="bold")
+    ax2.set_yticks(y); ax2.set_yticklabels(names, fontsize=9.0)
     ax2.invert_yaxis()
-    ax2.set_xlabel("Mean Scale-Free Accessible Fraction f at 8.0 Å (%)")
-    ax2.set_title("B. Scale-Free Exposure Fraction f (Plaque vs. CAA)")
-    ax2.legend(frameon=True, fontsize=8.5, loc="upper right")
+    ax2.set_xlabel("Mean Scale-Free Accessible Fraction f at 5.0 Å (%)")
+    ax2.set_title("B. Interior-Rung Accessible Fraction f (5.0 Å)")
+    ax2.legend(frameon=True, fontsize=8.3, loc="upper right")
 
     fig.tight_layout(pad=1.5)
     fig.savefig(FIG / "Figure_2_Clinical_Phase3_Quadrant_MultiLayer.png", bbox_inches="tight")
@@ -195,13 +195,12 @@ def make_fig2():
 
 
 def make_fig3():
-    """Figure 3: Kober 2016 + Perera 2026 TREM2 Ectodomain Mapping."""
+    """Figure 3: Kober 2016 + Perera 2026 TREM2 Ectodomain Mapping (unchanged clean layout)."""
     df_k = pd.read_csv(RES / "kober2016_trem2_epitope_mapping.csv")
 
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.6, 5.5), gridspec_kw={"width_ratios": [1.18, 1.0]})
 
-    y = np.arange(len(df_k))
-    h = 0.38
+    y = np.arange(len(df_k)); h = 0.38
     ax1.barh(y - h/2, df_k["SASA_5UD7_1.4A"], height=h, color="#94A3B8", label="1.4 Å (Water probe)")
     ax1.barh(y + h/2, df_k["SASA_5UD7_5.0A"], height=h, color=C_PLAQUE, label="5.0 Å (Macromolecular/VHH probe)")
     ax1.set_yticks(y)
@@ -243,7 +242,7 @@ def make_fig3():
 
 
 def make_fig4():
-    """Figure 4: Exploratory 200 ps OBC2 Pose Clusters & 7Q4M vs 8FF2 Decomposition."""
+    """Figure 4: Exploratory 200 ps OBC2 Pose Clusters & 7Q4M vs 8FF2 Decomposition (whole-number labels)."""
     df64 = pd.read_csv(OUT / "trem2_seated_results" / "trem2_seated_raw_64rep.csv")
     dfrep = pd.read_csv(OUT / "trem2_rep_results" / "trem2_replication_7q4m_8ff2_raw.csv")
 
@@ -274,11 +273,10 @@ def make_fig4():
     ax1.text(7.45, -92, "Deep basin (≤ −70)", fontsize=8.4, color=C_PLAQUE, ha="right")
     ax1.text(7.45, -62.5, "Intermediate", fontsize=8.4, color=C_GRAY, ha="right")
     ax1.text(7.45, -43, "Peripheral (> −55)", fontsize=8.4, color=C_CAA, ha="right")
-    ax1.annotate("1 rep: 80% bound (−1.0)", xy=(1.0, -1.0), xytext=(1.6, 7.0),
+    ax1.annotate("1 rep: 80% bound (−1)", xy=(1.0, -1.0), xytext=(1.6, 7.0),
                  arrowprops=dict(arrowstyle="->", color=C_CAA, lw=1.1), fontsize=8.4, color=C_CAA)
 
-    ax1.set_xticks(xs)
-    ax1.set_xticklabels([g[2] for g in groups], fontsize=8.6)
+    ax1.set_xticks(xs); ax1.set_xticklabels([g[2] for g in groups], fontsize=8.6)
     ax1.set_ylabel("Exploratory OBC2 ΔH_MM-GBSA (kcal/mol)")
     ax1.set_ylim(-104, 15)
     ax1.set_title("A. Exploratory 200 ps OBC2 Pose Clusters (Median & IQR)")
@@ -287,8 +285,8 @@ def make_fig4():
 
     cats = ["Total ΔH", "vdW (Shape)", "Elec + GB"]
     x2 = np.arange(len(cats)); w = 0.34
-    m7 = [dfrep[dfrep["Fibril"]=="7Q4M"][c].median() for c in ("dG_total", "dG_vdW", "dG_elec_GB")]
-    m8 = [dfrep[dfrep["Fibril"]=="8FF2"][c].median() for c in ("dG_total", "dG_vdW", "dG_elec_GB")]
+    m7 = [round(dfrep[dfrep["Fibril"]=="7Q4M"][c].median()) for c in ("dG_total", "dG_vdW", "dG_elec_GB")]
+    m8 = [round(dfrep[dfrep["Fibril"]=="8FF2"][c].median()) for c in ("dG_total", "dG_vdW", "dG_elec_GB")]
     iqr7 = [(dfrep[dfrep["Fibril"]=="7Q4M"][c].quantile(0.75) - dfrep[dfrep["Fibril"]=="7Q4M"][c].quantile(0.25))/2 for c in ("dG_total", "dG_vdW", "dG_elec_GB")]
     iqr8 = [(dfrep[dfrep["Fibril"]=="8FF2"][c].quantile(0.75) - dfrep[dfrep["Fibril"]=="8FF2"][c].quantile(0.25))/2 for c in ("dG_total", "dG_vdW", "dG_elec_GB")]
 
@@ -298,8 +296,8 @@ def make_fig4():
     for idx in range(len(cats)):
         y7 = m7[idx] + iqr7[idx] + 1.8 if m7[idx] >= 0 else m7[idx] - iqr7[idx] - 3.6
         y8 = m8[idx] + iqr8[idx] + 1.8 if m8[idx] >= 0 else m8[idx] - iqr8[idx] - 3.6
-        ax2.text(x2[idx] - w/2, y7, f"{m7[idx]:+.1f}", ha="center", fontsize=8.8, fontweight="bold", color=C_PLAQUE)
-        ax2.text(x2[idx] + w/2, y8, f"{m8[idx]:+.1f}", ha="center", fontsize=8.8, fontweight="bold", color=C_CAA)
+        ax2.text(x2[idx] - w/2, y7, f"{m7[idx]:+d}", ha="center", fontsize=9.0, fontweight="bold", color=C_PLAQUE)
+        ax2.text(x2[idx] + w/2, y8, f"{m8[idx]:+d}", ha="center", fontsize=9.0, fontweight="bold", color=C_CAA)
 
     ax2.set_xticks(x2); ax2.set_xticklabels(cats)
     ax2.set_ylabel("Median OBC2 Enthalpy Component (kcal/mol)")
@@ -313,7 +311,7 @@ def make_fig4():
 
 
 def make_fig5():
-    """Figure 5: Steric ApoE Corona Occlusion & Engineered VHH Blueprint (resolving natural TREM2 paradox)."""
+    """Figure 5: Path B Steric Corona Occlusion & Format/Geometry Engineering Blueprint."""
     df_sc = pd.read_csv(RES / "steric_corona_occlusion_analysis.csv")
 
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.6, 5.1), gridspec_kw={"width_ratios": [1.05, 1.25]})
@@ -335,22 +333,22 @@ def make_fig5():
     ax1.legend(frameon=True, fontsize=8.4, loc="lower left")
 
     ax2.axis("off"); ax2.set_xlim(0, 10); ax2.set_ylim(0, 10)
-    ax2.set_title("B. Imposing Engineered Plaque Selectivity via V40–I41–A42 Gate", pad=8)
+    ax2.set_title("B. Path B Design Rules: Format & Geometry Over Linear Epitopes", pad=8)
 
     b1 = mpatches.FancyBboxPatch((0.25, 5.45), 9.5, 3.8, boxstyle="round,pad=0.25", fc="#FEF2F2", ec=C_CAA, lw=1.7)
     ax2.add_patch(b1)
-    ax2.text(5.0, 8.70, "1. Physiological TREM2 & Pan-TREM2 Agonists (AL002)", color="#991B1B", fontsize=9.8, fontweight="bold", ha="center")
-    ax2.text(0.55, 7.65, "• Natural TREM2 senses the ApoE corona via its hydrophobic apex (Perera 2026)", fontsize=8.8, color="#1E293B")
-    ax2.text(0.55, 6.75, "• Pan-TREM2 agonists cross-link TREM2 on CAA vessels without isoform gating", fontsize=8.8, color="#1E293B")
-    ax2.text(0.55, 5.85, "• Outcome: Perivascular macrophage activation & ARIA without clinical benefit", fontsize=8.8, color="#991B1B", fontweight="bold")
+    ax2.text(5.0, 8.70, "1. Why Static Linear Epitope Gating Fails Across Patient Folds", color="#991B1B", fontsize=9.6, fontweight="bold", ha="center")
+    ax2.text(0.55, 7.65, "• Interior-rung VAL40 is buried (0.0 Å² at 5 Å) in 3/4 plaques & CAA 8BG0", fontsize=8.7, color="#1E293B")
+    ax2.text(0.55, 6.75, "• ALA42 is buried in Type II plaque 7Q4M (0.0 Å²); E3–D7 is not CAA-exclusive", fontsize=8.7, color="#1E293B")
+    ax2.text(0.55, 5.85, "• All 7 Phase 3 clinical mAbs engage multi-layer CAA interior rungs", fontsize=8.7, color="#991B1B", fontweight="bold")
 
     b2 = mpatches.FancyBboxPatch((0.25, 0.45), 9.5, 4.4, boxstyle="round,pad=0.25", fc="#F0FDFA", ec=C_VHH, lw=1.7)
     ax2.add_patch(b2)
-    ax2.text(5.0, 4.30, "2. Engineered V40–I41–A42-Gated VHH Bispecific (Imposed Gate)", color="#115E59", fontsize=9.8, fontweight="bold", ha="center")
-    ax2.text(0.55, 3.35, "• Imposes artificial selectivity: V40 (4/4 plaques) + sequence-restricted I41–A42", fontsize=8.8, color="#1E293B")
-    ax2.text(0.55, 2.45, "• Spares CAA Aβ40 (0/4 multi-layer stacks resolve V40; I41–A42 absent by seq.)", fontsize=8.8, color="#1E293B")
-    ax2.text(0.55, 1.55, "• Leaves TREM2 ApoE-binding apex untouched; compact VHH (~25 Å footprint)", fontsize=8.8, color="#1E293B")
-    ax2.text(0.75, 0.82, "targets nascent / fenestrated plaque margins where ApoE coats are sparse", fontsize=8.8, color="#115E59", fontweight="bold")
+    ax2.text(5.0, 4.30, "2. Structurally Viable Compartment-Selective Engineering", color="#115E59", fontsize=9.6, fontweight="bold", ha="center")
+    ax2.text(0.55, 3.35, "• Fibril-End / Protofibril Targeting: Exploits exposed growing tips where C-term", fontsize=8.7, color="#1E293B")
+    ax2.text(0.75, 2.65, "residues (A42) are unoccluded before mature ApoE corona deposition", fontsize=8.7, color="#1E293B")
+    ax2.text(0.55, 1.80, "• Apex-Sparing TREM2 Engagement: Leaves Perera (2026) ApoE-binding apex intact", fontsize=8.7, color="#1E293B")
+    ax2.text(0.55, 0.95, "• Format & Delivery Gating: Compact VHH + parenchymal BBB shuttle", fontsize=8.7, color="#115E59", fontweight="bold")
 
     fig.tight_layout(pad=1.5)
     fig.savefig(FIG / "Figure_5_Steric_Corona_and_Engineered_VHH_Blueprint.png", bbox_inches="tight")
@@ -358,30 +356,29 @@ def make_fig5():
 
 
 def make_graphical_abstract():
-    """Elsevier JMGM Graphical Abstract (5.5 x 2.5 in @ 300 DPI)."""
     fig, ax = plt.subplots(figsize=(5.5, 2.5), dpi=300)
     ax.axis("off"); ax.set_xlim(0, 10); ax.set_ylim(0, 5.4)
-    ax.text(5.0, 5.0, "960-Point Multi-Probe Cryo-EM Audit (9 Patient Aβ Fibrils) + Clinical Quadrant Map",
-            fontsize=8.2, fontweight="bold", ha="center", color="#0F172A")
+    ax.text(5.0, 5.0, "960-Pt Interior Z-Rung Cryo-EM Audit (9 Patient Aβ Fibrils): Limits of Epitope Gating",
+            fontsize=7.8, fontweight="bold", ha="center", color="#0F172A")
 
-    p1 = mpatches.FancyBboxPatch((0.2, 1.45), 4.5, 3.05, boxstyle="round,pad=0.16", fc="#EFF6FF", ec=C_PLAQUE, lw=1.4)
+    p1 = mpatches.FancyBboxPatch((0.2, 1.45), 4.5, 3.05, boxstyle="round,pad=0.16", fc="#FEF2F2", ec=C_CAA, lw=1.4)
     ax.add_patch(p1)
-    ax.text(2.45, 4.10, "Parenchymal Plaque Aβ42 (n = 4)", fontsize=7.6, fontweight="bold", ha="center", color=C_PLAQUE)
-    ax.text(2.45, 3.30, "V40–I41–A42 Gate", fontsize=8.4, fontweight="bold", ha="center", color="#B45309")
-    ax.text(2.45, 2.55, "V40 exposed 4/4 | A42 exposed 3/4", fontsize=7.0, ha="center", color="#1E293B")
-    ax.text(2.45, 1.85, "→ Unoccupied Low-CAA Quadrant", fontsize=7.2, fontweight="bold", ha="center", color=C_VHH)
+    ax.text(2.45, 4.10, "No Universal Static Epitope Gate", fontsize=7.5, fontweight="bold", ha="center", color=C_CAA)
+    ax.text(2.45, 3.30, "V40 Buried | A42 Partial", fontsize=8.0, fontweight="bold", ha="center", color="#991B1B")
+    ax.text(2.45, 2.55, "E3–D7 on Plaque 8EZE | All 7 mAbs Hit CAA", fontsize=6.5, ha="center", color="#1E293B")
+    ax.text(2.45, 1.85, "Fibril ends & 1-ch 8QN7 cause artifacts", fontsize=6.6, fontweight="bold", ha="center", color="#475569")
 
-    p2 = mpatches.FancyBboxPatch((5.3, 1.45), 4.5, 3.05, boxstyle="round,pad=0.16", fc="#FEF2F2", ec=C_CAA, lw=1.4)
+    p2 = mpatches.FancyBboxPatch((5.3, 1.45), 4.5, 3.05, boxstyle="round,pad=0.16", fc="#F0FDFA", ec=C_VHH, lw=1.4)
     ax.add_patch(p2)
-    ax.text(7.55, 4.10, "Multi-Layer CAA Aβ40 (n = 4)", fontsize=7.6, fontweight="bold", ha="center", color=C_CAA)
-    ax.text(7.55, 3.30, "All 7 Phase 3 mAbs Hit CAA", fontsize=8.0, fontweight="bold", ha="center", color=C_CAA)
-    ax.text(7.55, 2.55, "46–121 Å²/res | I41–A42 absent by seq.", fontsize=6.9, ha="center", color="#1E293B")
-    ax.text(7.55, 1.85, "→ Spared by Engineered VHH Gate", fontsize=7.2, fontweight="bold", ha="center", color=C_VHH)
+    ax.text(7.55, 4.10, "Format & Geometry Engineering", fontsize=7.5, fontweight="bold", ha="center", color=C_VHH)
+    ax.text(7.55, 3.30, "Apex-Sparing VHH-TREM2", fontsize=8.0, fontweight="bold", ha="center", color="#115E59")
+    ax.text(7.55, 2.55, "Target growing fibril ends / protofibrils", fontsize=6.7, ha="center", color="#1E293B")
+    ax.text(7.55, 1.85, "Preserve Perera (2026) ApoE apex", fontsize=6.8, fontweight="bold", ha="center", color=C_PLAQUE)
 
     p3 = mpatches.FancyBboxPatch((0.2, 0.16), 9.6, 1.02, boxstyle="round,pad=0.12", fc="#F8FAFC", ec="#64748B", lw=1.0)
     ax.add_patch(p3)
-    ax.text(5.0, 0.67, "Physiological TREM2 senses ApoE corona (apex)\n→ Engineered VHH-TREM2 imposes plaque selectivity at nascent margins",
-            fontsize=6.4, fontweight="bold", ha="center", va="center", color="#334155")
+    ax.text(5.0, 0.67, "Selectivity cannot rely on static interior fibril epitopes alone\n→ Engineer via fibril-end/protofibril geometry, compact VHH format & BBB delivery",
+            fontsize=6.3, fontweight="bold", ha="center", va="center", color="#334155")
 
     fig.subplots_adjust(left=0.01, right=0.99, top=0.99, bottom=0.01)
     fig.savefig(FIG / "Graphical_Abstract_JMGM.png", dpi=300)
@@ -390,4 +387,4 @@ def make_graphical_abstract():
 
 if __name__ == "__main__":
     make_fig1(); make_fig2(); make_fig3(); make_fig4(); make_fig5(); make_graphical_abstract()
-    print("Generated all 5 sequential JMGM figures + Graphical Abstract in", FIG)
+    print("Generated all 5 Path B JMGM figures + Graphical Abstract cleanly!")

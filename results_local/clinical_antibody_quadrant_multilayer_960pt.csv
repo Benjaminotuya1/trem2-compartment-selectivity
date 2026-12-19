@@ -1,9 +1,9 @@
-Antibody,Trial,Isotype,Epitope,Phase3_ARIA_E_pct,Plaque_Resolved_n4,Plaque_Exposed_f01_n4,CAA_MultiLayer_Resolved_n4,CAA_MultiLayer_Exposed_f01_n4,Plaque_8A_Resolved_Mean,CAA_8A_Resolved_Mean,Plaque_Frac_8A_Mean,CAA_Frac_8A_Mean
-Aducanumab,EMERGE/ENGAGE,IgG1,E3-D7 (N-term),35.2,1,0,2,1,66.2,95.4,0.0053,0.0085
-Gantenerumab,GRADUATE I/II,IgG1,E3-S8 + H13-F20,24.9,4,2,4,1,104.0,82.6,0.0093,0.0076
-Donanemab,TRAILBLAZER-ALZ 2,IgG1,pE3-D7 (N3pG),24.0,1,0,2,1,66.2,95.4,0.0053,0.0085
-Bapineuzumab,Studies 301/302,IgG1,D1-R5 (N-term),15.3,1,1,2,1,115.0,121.4,0.0107,0.0115
-Lecanemab,Clarity AD,IgG1,D1-G9 (Protofibril),12.6,2,1,2,1,196.9,91.8,0.0382,0.0096
-Solanezumab,EXPEDITION3,IgG1,K16-A21 (Mid-region),0.9,4,0,4,1,75.1,46.0,0.0072,0.0045
-Crenezumab,CREAD/CREAD2,IgG4,H13-V24 (Mid-region),0.3,4,3,4,1,116.5,58.4,0.0112,0.0056
-V40-I41-A42 Gate,Proposed Design,VHH-TREM2,V40-I41-A42 (C-term),,4,2,0,0,101.9,,0.0142,
+Antibody,Trial,Isotype,Epitope,Phase3_ARIA_E_pct,Plaque_Resolved_n4,Plaque_Exposed_f01_n4,CAA_MultiLayer_Resolved_n4,CAA_MultiLayer_Exposed_f01_n4,Plaque_5A_Resolved_Mean,CAA_5A_Resolved_Mean,Plaque_Frac_5A_Mean,CAA_Frac_5A_Mean,Plaque_8A_Resolved_Mean,CAA_8A_Resolved_Mean,Plaque_Frac_8A_Mean,CAA_Frac_8A_Mean
+Aducanumab,EMERGE/ENGAGE,IgG1,E3-D7 (N-term),35.2,1,0,2,0,21.7,20.9,0.0039,0.004,15.2,22.4,0.0013,0.002
+Gantenerumab,GRADUATE I/II,IgG1,E3-S8 + H13-F20,24.9,4,0,4,0,19.2,19.4,0.0036,0.0037,19.4,20.0,0.0017,0.0018
+Donanemab,TRAILBLAZER-ALZ 2,IgG1,pE3-D7 (N3pG),24.0,1,0,2,0,21.7,20.9,0.0039,0.004,15.2,22.4,0.0013,0.002
+Bapineuzumab,Studies 301/302,IgG1,D1-R5 (N-term),15.3,1,0,2,0,37.5,29.1,0.0075,0.0059,36.9,29.6,0.0036,0.0028
+Lecanemab,Clarity AD,IgG1,D1-G9 (Protofibril),12.6,2,1,2,0,56.6,20.6,0.0227,0.0047,63.3,20.1,0.0124,0.0021
+Solanezumab,EXPEDITION3,IgG1,K16-A21 (Mid-region),0.9,4,0,4,0,10.7,7.7,0.0021,0.0016,9.7,7.6,0.0009,0.0008
+Crenezumab,CREAD/CREAD2,IgG4,H13-V24 (Mid-region),0.3,4,0,4,0,23.9,12.1,0.0048,0.0024,25.2,12.4,0.0024,0.0012
+V40-I41-A42 Gate,Proposed Design,VHH-TREM2,V40-I41-A42 (C-term),,4,0,1,0,10.1,0.0,0.0031,0.0,7.4,0.0,0.0012,0.0
