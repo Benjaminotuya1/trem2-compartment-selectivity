@@ -1,0 +1,53 @@
+{
+  "trem2_5ud7": {
+    "pdb": "5UD7",
+    "chain": "A",
+    "n_residues": 109,
+    "dimensions_A": [
+      31.4,
+      36.6,
+      39.3
+    ],
+    "total_sasa_A2": 6316.2,
+    "net_charge_pH74": 4,
+    "basic_patch_residues": [
+      46,
+      47,
+      48,
+      62,
+      76,
+      77
+    ],
+    "basic_patch_charge": 6,
+    "basic_patch_sasa_A2": 471.3,
+    "hydrophobic_apex_residues": [
+      41,
+      44,
+      69,
+      70,
+      71,
+      72,
+      74
+    ],
+    "hydrophobic_apex_sasa_A2": 780.5
+  },
+  "fibril_link": {
+    "md_table_found": true,
+    "columns": [
+      "resSeq",
+      "resName",
+      "Plaque_7Q4B_SASA14",
+      "Plaque_7Q4B_SASA14_std",
+      "Plaque_7Q4B_SASA50",
+      "Plaque_7Q4B_SASA50_std",
+      "Plaque_7Q4B_RMSF",
+      "Vessel_8QN6_SASA14",
+      "Vessel_8QN6_SASA14_std",
+      "Vessel_8QN6_SASA50",
+      "Vessel_8QN6_SASA50_std",
+      "Vessel_8QN6_RMSF",
+      "Delta_SASA14_Plaque_minus_Vessel",
+      "Delta_SASA50_Plaque_minus_Vessel"
+    ]
+  }
+}
